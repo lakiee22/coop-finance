@@ -2,16 +2,16 @@
  "JPMorgan Chase": {
   "best": 1344,
   "zero_runs": 0,
-  "fail_runs": 2,
-  "err": "HTTPError: HTTP Error 302: Moved Temporarily",
-  "last_n": 0
+  "fail_runs": 0,
+  "err": "",
+  "last_n": 1327
  },
  "State Street": {
   "best": 217,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 157
+  "last_n": 156
  },
  "John Hancock / Manulife": {
   "best": 123,
