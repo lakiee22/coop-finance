@@ -5575,8 +5575,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027",
-"company": "NVIDIA",
+"title": "2027 Finance Intern",
+"company": "Coach USA",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4461271713": {
@@ -24733,7 +24733,7 @@
 },
 "https://www.linkedin.com/jobs/view/4458301777": {
 "first_seen": "2026-11-23",
-"title": "Family Office Accounting Internship - Summer 2027 - San Jose",
+"title": "Family Office Accounting Internship - Summer 2027 - San Jose, CA",
 "company": "Frank, Rimerman + Co. LLP",
 "desc": ""
 },
@@ -53109,6 +53109,270 @@
 "first_seen": "2026-12-14",
 "title": "Business Analyst Intern",
 "company": "Axos Financial",
+"desc": ""
+},
+"https://careers.statestreet.com/global/en/job/R-802324/state-street-enterprise-risk-management-ai-risk-governance-summer-internship-202": {
+"first_seen": "2026-12-14",
+"title": "State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027",
+"company": "State Street",
+"desc": ""
+},
+"https://careers.pnc.com/global/en/job/R244388/pnc-wealth-management-summer-internship": {
+"first_seen": "2026-12-14",
+"title": "PNC Wealth Management Summer Internship",
+"company": "PNC",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/8db1b57f-5251-4cd4-888a-7b18fb9210c7": {
+"first_seen": "2026-12-14",
+"title": "Risk Solutions FP&A Intern",
+"company": "AmTrust Financial",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f763f11a-37c4-4054-a27b-d14e5e60f793": {
+"first_seen": "2026-12-14",
+"title": "Asset Management Summer Associate Intern",
+"company": "Welltower",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f3f3a919-6845-4a70-b68e-0b981e51831e": {
+"first_seen": "2026-12-14",
+"title": "Go To Market Intern",
+"company": "Kroll",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501219935": {
+"first_seen": "2026-12-14",
+"title": "Banking Analyst (Coverage/M&A) Summer Internship Program 2028 New York City",
+"company": "Jobs via eFinancialCareers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501229610": {
+"first_seen": "2026-12-14",
+"title": "Banking Analyst Summer Internship Program 2028 Chicago",
+"company": "Jobs via eFinancialCareers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501999717": {
+"first_seen": "2026-12-14",
+"title": "2028 Summer Analyst Program - M&A (Dallas)",
+"company": "TD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502207879": {
+"first_seen": "2026-12-14",
+"title": "Transaction Advisory Services - TAS Summer 2027 Internship \u2013 New York, NY",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501908753": {
+"first_seen": "2026-12-14",
+"title": "2028 Summer Analyst Program - Investment Banking, Generalist (New York)",
+"company": "TD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500326160": {
+"first_seen": "2026-12-14",
+"title": "Intern, Valuation Services",
+"company": "Kroll",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501904986": {
+"first_seen": "2026-12-14",
+"title": "2028 Summer Analyst Program - Investment Banking, Healthcare (New York)",
+"company": "TD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502209776": {
+"first_seen": "2026-12-14",
+"title": "Valuation Advisory Services - VAS Summer 2027 Internship \u2013 Chicago, IL, New York, NY & Bethesda, MD",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502208861": {
+"first_seen": "2026-12-14",
+"title": "Project Finance Consulting Advisory Services - PFC Summer 2027 Internship \u2013 Charlotte, NC",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500316192": {
+"first_seen": "2026-12-14",
+"title": "Private Equity Solutions Summer Internship",
+"company": "Barings",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501700606": {
+"first_seen": "2026-12-14",
+"title": "Finance Intern - Summer 2027",
+"company": "Wabash",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500307823": {
+"first_seen": "2026-12-14",
+"title": "Accounting Intern",
+"company": "Flint Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500315709": {
+"first_seen": "2026-12-14",
+"title": "Tax Intern, Core Tax Services - Summer 2028 (Philadelphia)",
+"company": "BDO USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502206676": {
+"first_seen": "2026-12-14",
+"title": "Government Contract Audit Advisory Summer 2027 Internship \u2013 Tysons, VA",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500324333": {
+"first_seen": "2026-12-14",
+"title": "Tax Intern, Core Tax Services - Summer 2028 (Woodbridge)",
+"company": "BDO USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501954288": {
+"first_seen": "2026-12-14",
+"title": "Intern, Accounting",
+"company": "Invenergy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501954286": {
+"first_seen": "2026-12-14",
+"title": "Intern, Corporate Accounting",
+"company": "Invenergy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502219330": {
+"first_seen": "2026-12-14",
+"title": "CFO Advisory\u00a0Summer 2027 Internship \u2013 New York, NY",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501953335": {
+"first_seen": "2026-12-14",
+"title": "Intern, Treasury",
+"company": "Invenergy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501914667": {
+"first_seen": "2026-12-14",
+"title": "2028 Summer Analyst Program - Corporate Banking (New York)",
+"company": "TD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501908817": {
+"first_seen": "2026-12-14",
+"title": "2028 Summer Analyst Program - Capital Markets (New York)",
+"company": "TD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501229608": {
+"first_seen": "2026-12-14",
+"title": "Public Finance Analyst Summer Internship Program 2028 New York",
+"company": "Jobs via eFinancialCareers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501225762": {
+"first_seen": "2026-12-14",
+"title": "Equity Research Analyst Summer Internship Program 2028 New York",
+"company": "Jobs via eFinancialCareers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501224788": {
+"first_seen": "2026-12-14",
+"title": "Credit Research Analyst Summer Internship Program 2028 New York",
+"company": "Jobs via eFinancialCareers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499940418": {
+"first_seen": "2026-12-14",
+"title": "Business Systems Analyst Intern",
+"company": "SoTalent",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500313450": {
+"first_seen": "2026-12-14",
+"title": "Finance Assistant (WUSA Intern)",
+"company": "Wycliffe Bible Translators USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500310858": {
+"first_seen": "2026-12-14",
+"title": "Assurance Intern - Winter 2028 (Philadelphia/Cherry Hill)",
+"company": "BDO USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502219081": {
+"first_seen": "2026-12-14",
+"title": "Audit Winter 2028 Internship - Atlanta, GA",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4460103925": {
+"first_seen": "2026-12-14",
+"title": "2027 Spring Internship",
+"company": "Doeren Mayhew",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502210539": {
+"first_seen": "2026-12-14",
+"title": "Audit Winter 2028 Internship \u2013 Parsippany, NJ",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501979806": {
+"first_seen": "2026-12-14",
+"title": "2027 Staff Accountant Intern",
+"company": "Novogradac",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4373387681": {
+"first_seen": "2026-12-14",
+"title": "I-26075 - Accounting Part-Time Intern",
+"company": "Hilcorp",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502222288": {
+"first_seen": "2026-12-14",
+"title": "Internal Audit Intern (UA-Johns Hopkins Office of Hopkins Internal Audits)",
+"company": "The Johns Hopkins University",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501901350": {
+"first_seen": "2026-12-14",
+"title": "Branch Operations Intern",
+"company": "Republic Finance",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499585133": {
+"first_seen": "2026-12-14",
+"title": "Summer 2027 Internship Program | Commercial, High Growth Track: \u2022 Sales \u2022 Marketing \u2022 Vendor Management \u2022 Business Development \u2022 Product Management \u2022 Data Analytics",
+"company": "TD SYNNEX North America",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501218951": {
+"first_seen": "2026-12-14",
+"title": "Banking Analyst (Capital Markets) Summer Internship Program 2028 New York City",
+"company": "Jobs via eFinancialCareers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502214145": {
+"first_seen": "2026-12-14",
+"title": "2028 Summer Analyst Program \u2013 Investment Banking, Technology (San Francisco)",
+"company": "TD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501934676": {
+"first_seen": "2026-12-14",
+"title": "Investment Processes Intern, Summer 2027",
+"company": "Arrowstreet Capital, Limited Partnership",
+"desc": ""
+},
+"https://sonoco.wd1.myworkdayjobs.com/CorporateCareers/job/Canton-OH-USA/Operations-Co-op_JR-159803": {
+"first_seen": "2026-12-14",
+"title": "Operations Co-op",
+"company": "Sonoco",
 "desc": ""
 }
 }
