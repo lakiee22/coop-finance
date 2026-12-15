@@ -5575,8 +5575,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "2027 Finance Intern",
-"company": "Coach USA",
+"title": "ESPN Strategy Intern, New York City, Summer 2027",
+"company": "ESPN",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4461271713": {
@@ -27925,7 +27925,7 @@
 },
 "https://simplify.jobs/jobs/click/1d85e5b7-7676-48fb-9434-5e71e94e1bcc": {
 "first_seen": "2026-11-27",
-"title": "Financial Planning & Analysis Intern",
+"title": "FP&A Intern",
 "company": "Galaxy",
 "desc": ""
 },
@@ -29635,7 +29635,7 @@
 },
 "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8": {
 "first_seen": "2026-11-28",
-"title": "Robotics Intern, Prototyping and Robotics Operations",
+"title": "Robotics Intern, Program Management and Operations",
 "company": "Toyota Research Institute",
 "desc": ""
 },
@@ -46261,7 +46261,7 @@
 },
 "https://www.ue.org/about-ue/careers/job-openings": {
 "first_seen": "2026-12-02",
-"title": "Finance Intern",
+"title": "Underwriting Operations Intern",
 "company": "United Educators",
 "desc": ""
 },
@@ -53373,6 +53373,390 @@
 "first_seen": "2026-12-14",
 "title": "Operations Co-op",
 "company": "Sonoco",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/fe35b809-ac07-49cb-a7a2-c8f30828f34d": {
+"first_seen": "2026-12-15",
+"title": "Internal Audit Co-op",
+"company": "Biogen",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/19ed80c6-dcdb-435b-9bae-97971a9c68d9": {
+"first_seen": "2026-12-15",
+"title": "IT SOX and Audit Co-op",
+"company": "Biogen",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/64fc9e4f-45be-4e8b-96fc-534ec549c7dd": {
+"first_seen": "2026-12-15",
+"title": "Operational Excellence Digital Analytics Co-op",
+"company": "Sanofi",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/7bbb7ed9-504f-4397-aea0-9c5d00c26a66": {
+"first_seen": "2026-12-15",
+"title": "Tax Analyst Co-op",
+"company": "Cencora",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/0855013d-0357-40e3-a877-d2d96c88f7d5": {
+"first_seen": "2026-12-15",
+"title": "Summer Intern",
+"company": "PanAgora",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e313ce7e-dd62-43ad-ab85-8686a717c386": {
+"first_seen": "2026-12-15",
+"title": "Strategic Business Planning & Execution Intern",
+"company": "Alexion",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e814f1c3-830e-47ff-90a6-087ef9036cd7": {
+"first_seen": "2026-12-15",
+"title": "Commercial Real Estate Finance Intern",
+"company": "The RMR Group",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/765ee821-831a-4666-ada4-56088a4ab7ab": {
+"first_seen": "2026-12-15",
+"title": "Development & Project Management Intern",
+"company": "The RMR Group",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/9062d2dd-9741-4e00-a8be-c138f5b7db21": {
+"first_seen": "2026-12-15",
+"title": "Office & Industrial Analyst Intern",
+"company": "The RMR Group",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/26309908-dc41-4873-9600-704af9e1b7ff": {
+"first_seen": "2026-12-15",
+"title": "Tax Intern",
+"company": "The RMR Group",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/66b840c2-1146-4d9c-8b01-aed77b239194": {
+"first_seen": "2026-12-15",
+"title": "Strategy & Operations Intern",
+"company": "Vertex Pharmaceuticals",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/710cbf5b-a343-476f-b335-89400d95f7c7": {
+"first_seen": "2026-12-15",
+"title": "Tax Intern",
+"company": "Vertex Pharmaceuticals",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/95d18d28-e13a-4066-9fbf-402d5851a051": {
+"first_seen": "2026-12-15",
+"title": "College Financial Representative Intern",
+"company": "Northwestern Mutual",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/a2597b81-a54a-42a0-854e-1f747c64fbcd": {
+"first_seen": "2026-12-15",
+"title": "Data Science Intern",
+"company": "Analysis Group",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f89e430a-e20b-409f-b831-ebac39a9354e": {
+"first_seen": "2026-12-15",
+"title": "Senior Data Science Intern",
+"company": "Analysis Group",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/9f0abe5a-04b1-4800-a215-0b2c0ce8fc7d": {
+"first_seen": "2026-12-15",
+"title": "Commercial Credit Intern",
+"company": "M&T Bank",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/81191f87-99a3-4e94-bd72-145a5adae971": {
+"first_seen": "2026-12-15",
+"title": "Liquidity Product Intern",
+"company": "State Street",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/4d2ff3ff-bd09-4275-bd85-25d166a61b91": {
+"first_seen": "2026-12-15",
+"title": "Sales Operations Program Specialist Intern",
+"company": "Schneider Electric",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/2797cfc2-93f6-45e8-8e1c-8a2ee92c8dff": {
+"first_seen": "2026-12-15",
+"title": "M&A Summer Analyst Intern",
+"company": "Harris Williams",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/a36706b9-c35e-4836-b10b-8cd633307ca5": {
+"first_seen": "2026-12-15",
+"title": "Process Risk and Controls Consulting Associate Intern",
+"company": "RSM",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/20d9132a-ffc2-414a-8f62-9148b645cf17": {
+"first_seen": "2026-12-15",
+"title": "Transit Tech Lab Intern",
+"company": "Port Authority NY NJ",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/3c2eec1a-d5ee-4e46-be9d-ba56123fb3e4": {
+"first_seen": "2026-12-15",
+"title": "Summer Intern",
+"company": "Port Authority NY NJ",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/82d0a20f-d7e3-4fe1-bd33-96d968845dec": {
+"first_seen": "2026-12-15",
+"title": "Wealth Management Intern",
+"company": "Morgan Stanley",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/af088cfe-5d29-4856-acb0-e09d444adad4": {
+"first_seen": "2026-12-15",
+"title": "Analyst Intern",
+"company": "ORIX",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/252fea0e-c60f-42ef-88c3-4fbf28a63442": {
+"first_seen": "2026-12-15",
+"title": "Preventative Maintenance Operations Support Intern",
+"company": "Metropolitan Transportation Authority",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/5bdad04b-a77c-4266-b80f-04e09a4f13c0": {
+"first_seen": "2026-12-15",
+"title": "Intern",
+"company": "Morgan Stanley",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/68979740-b33f-4723-9987-a1d36e175bff": {
+"first_seen": "2026-12-15",
+"title": "Summer Intern",
+"company": "S&P Global",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/be87c478-62d1-48d7-a8b7-1726f24a9599": {
+"first_seen": "2026-12-15",
+"title": "Commercial Intern",
+"company": "S&P Global",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/725cf832-4f89-4b26-bc31-4273c8f36b27": {
+"first_seen": "2026-12-15",
+"title": "Inside Sales Intern",
+"company": "S&P Global",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/b0903f27-22b3-4457-9be7-290122c7daa8": {
+"first_seen": "2026-12-15",
+"title": "Finance Intern",
+"company": "Port Authority NY NJ",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/96e9c765-a1f9-40eb-8960-d895cda3353b": {
+"first_seen": "2026-12-15",
+"title": "Studio Operations Intern",
+"company": "Complex",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f2b6d752-1984-4a48-a45d-cbf89e04c662": {
+"first_seen": "2026-12-15",
+"title": "Innovation Intern",
+"company": "Port Authority NY NJ",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/70e837f8-9c13-47ab-accf-e035652f1bdf": {
+"first_seen": "2026-12-15",
+"title": "Economics Intern",
+"company": "Port Authority NY NJ",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/2b1819b0-c5de-48ae-a954-9537829fc554": {
+"first_seen": "2026-12-15",
+"title": "Investment Banking Analyst, Debt Advisory Intern",
+"company": "Baird",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/c3163975-3971-414b-a11a-a881cc774ab1": {
+"first_seen": "2026-12-15",
+"title": "Summer Analyst Intern",
+"company": "Obra Capital",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/afb9faaa-fc80-49df-a21d-16f74bdec541": {
+"first_seen": "2026-12-15",
+"title": "Digital Marketing & Strategy Intern",
+"company": "Roc Nation",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/58ec58fa-44b3-486c-a4df-feba219bd568": {
+"first_seen": "2026-12-15",
+"title": "Creative Strategy Intern",
+"company": "Roc Nation",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/53778f28-aa3a-4c97-aff2-61f133478617": {
+"first_seen": "2026-12-15",
+"title": "People Intern",
+"company": "Emerson Collective",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/166a9ea1-f15c-4cb8-a05a-791bef3e9649": {
+"first_seen": "2026-12-15",
+"title": "Sales and Trading Intern",
+"company": "Jane Street",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d9a3c20f-ae69-456a-a5f5-63cae5ed874b": {
+"first_seen": "2026-12-15",
+"title": "Corporate Finance Intern",
+"company": "Ardian",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502218219": {
+"first_seen": "2026-12-15",
+"title": "Applied Products - MBA Internship (Spring)",
+"company": "Aleph",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500352164": {
+"first_seen": "2026-12-15",
+"title": "Financial Planning and Analysis Intern",
+"company": "Hexion Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4459071670": {
+"first_seen": "2026-12-15",
+"title": "Future Finance Leaders Program - Summer 2027 Intern (US Person Required)",
+"company": "Honeywell Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501432245": {
+"first_seen": "2026-12-15",
+"title": "Tax Intern - Summer 2027",
+"company": "Elevance Health",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501295949": {
+"first_seen": "2026-12-15",
+"title": "Tax/Audit Intern - Winter 2027 - Las Vegas, NV",
+"company": "CLA (CliftonLarsonAllen)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500307980": {
+"first_seen": "2026-12-15",
+"title": "Assurance Intern - Winter 2028 (Philadelphia/Cherry Hill)",
+"company": "BDO USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4469222741": {
+"first_seen": "2026-12-15",
+"title": "Audit Intern - Spring 2027 (Indianapolis, IN)",
+"company": "Carr, Riggs & Ingram",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500346885": {
+"first_seen": "2026-12-15",
+"title": "Internal Audit Intern",
+"company": "Panasonic North America",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502274739": {
+"first_seen": "2026-12-15",
+"title": "Investment Advisory Intern",
+"company": "Primerica Advisors",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501262283": {
+"first_seen": "2026-12-15",
+"title": "Wealth Management Intern",
+"company": "Heartland Bank and Trust Company",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501285858": {
+"first_seen": "2026-12-15",
+"title": "Summer 2027 Wealth Management Internship",
+"company": "Cerity Partners",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502230402": {
+"first_seen": "2026-12-15",
+"title": "Intern - Wealth Management",
+"company": "Trust Point Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502265996": {
+"first_seen": "2026-12-15",
+"title": "Business Analyst Intern",
+"company": "Ewing Marion Kauffman Foundation",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502251617": {
+"first_seen": "2026-12-15",
+"title": "Intern",
+"company": "STORE Capital",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/audaxprivateequity/jobs/4762177005": {
+"first_seen": "2026-12-15",
+"title": "2028 Private Equity Summer Analyst",
+"company": "Audax Private Equity",
+"desc": ""
+},
+"https://boards.greenhouse.io/inter/jobs/4759964005": {
+"first_seen": "2026-12-15",
+"title": "INTERN | ONBOARDING OPERATIONS BR MG",
+"company": "Inter",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183": {
+"first_seen": "2026-12-15",
+"title": "Intern - Finance",
+"company": "Sila",
+"desc": ""
+},
+"https://jobs.lever.co/okanagan/d54c1a26-e683-4752-8665-f1bd89239749": {
+"first_seen": "2026-12-15",
+"title": "Student Research Assistant, Entrepreneurship",
+"company": "Okanagan College",
+"desc": ""
+},
+"https://jobs.lever.co/viamericas/e69cf156-f5d6-4687-aed1-3732ddd44afd": {
+"first_seen": "2026-12-15",
+"title": "Compliance Transaction Monitor Intern",
+"company": "Viamericas",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/AECOM2/744000167011630": {
+"first_seen": "2026-12-15",
+"title": "Program & Project Management Intern",
+"company": "AECOM",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/AECOM2/744000166961372": {
+"first_seen": "2026-12-15",
+"title": "Program & Project Management Intern",
+"company": "AECOM",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/RedBull/744000167090869": {
+"first_seen": "2026-12-15",
+"title": "2027 Internship, Summer - RDS Operations",
+"company": "Red Bull",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166968375": {
+"first_seen": "2026-12-15",
+"title": "SAP iXp Intern - Customer Engagement Advisory",
+"company": "SAP IT Business Systeme",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000167027196": {
+"first_seen": "2026-12-15",
+"title": "Plant Operations Intern-Water Technologies",
+"company": "Veolia Environnement SA",
 "desc": ""
 }
 }
